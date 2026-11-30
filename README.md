@@ -125,6 +125,14 @@ Aspiring Cybersecurity Analyst | Google Cybersecurity Professional Certificate G
 - Demonstrated basic security automation and IP-based access management.
 - [View Activity](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/python/ip-allow-list-management)
 
+### AMA Cybersecurity Program
+
+#### Day 1 – Ethical Audit of a Cyber Threat Intelligence Request
+- Evaluated a simulated intelligence request for missing requirements, legal concerns, and privacy risks.
+- Defined ethical boundaries for OSINT activities and assessed the risks of collecting sensitive personal information.
+- Developed a recommendation based on legal, ethical, and privacy considerations.
+- [View Activity](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-01-ethical-intelligence-scope-audit)
+
 
 ## 📄 Certifications and Training
 
