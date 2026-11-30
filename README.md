@@ -1,6 +1,6 @@
 # Hi, I'm Jerwin!
 
-Aspiring Cybersecurity Analyst | Google Cybersecurity Professional Certificate Graduate
+Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Graduate
 
 ## 👨‍💻 Cybersecurity Projects
 
@@ -133,6 +133,11 @@ Aspiring Cybersecurity Analyst | Google Cybersecurity Professional Certificate G
 - Developed a recommendation based on legal, ethical, and privacy considerations.
 - [View Activity](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-01-ethical-intelligence-scope-audit)
 
+#### Day 2 – Ransomware Threat Intelligence Analysis
+- Analyzed a simulated ransomware incident affecting a healthcare organization.
+- Mapped adversary behaviors using MITRE ATT&CK, the Diamond Model, and the Cyber Kill Chain.
+- Examined attack progression, persistence, credential access, lateral movement, and data exfiltration.
+- [View Activity](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-02-ransomware-threat-intelligence-analysis)
 
 ## 📄 Certifications and Training
 
