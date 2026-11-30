@@ -139,6 +139,12 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Examined attack progression, persistence, credential access, lateral movement, and data exfiltration.
 - [View Activity](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-02-ransomware-threat-intelligence-analysis)
 
+#### Day 2 – Hands-on: Metasploitable2 Exploitation and SIEM Monitoring
+- Performed network reconnaissance and explored vulnerable services using Nmap and Metasploit.
+- Practiced exploitation techniques against Metasploitable2 in a controlled virtual lab.
+- Reviewed Metasploit sessions and examined security monitoring through a SIEM dashboard.
+- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/metasploitable2-exploitation-and-siem)
+
 ## 📄 Certifications and Training
 
 - Google Cybersecurity Professional Certificate
