@@ -151,6 +151,12 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Practiced command injection and investigated reverse-shell activity in a controlled DVWA environment.
 - [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/dvwa-penetration-testing-siem-analysis)
 
+#### Day 3 – Cyber Threat Intelligence Scoping and Automated IoC Harvesting
+- Evaluated a simulated intelligence request and defined ethical, privacy, and OSINT collection boundaries.
+- Developed and reviewed a Python-based threat intelligence harvesting workflow using five source categories.
+- Applied filtering concepts for dates, false positives, threat-family attribution, and healthcare-sector relevance.
+- [View Project](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-03-threat-intelligence-workflow)
+
 ## 📄 Certifications and Training
 
 - Google Cybersecurity Professional Certificate
