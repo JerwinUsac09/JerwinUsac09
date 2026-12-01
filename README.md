@@ -145,6 +145,12 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Reviewed Metasploit sessions and examined security monitoring through a SIEM dashboard.
 - [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/metasploitable2-exploitation-and-siem)
 
+#### Day 3 – Hands-on: DVWA Penetration Testing and SIEM Analysis
+- Enumerated web application directories using Gobuster and reviewed vulnerability findings with OWASP ZAP.
+- Investigated security events through Elastic/Kibana and examined activity associated with testing.
+- Practiced command injection and investigated reverse-shell activity in a controlled DVWA environment.
+- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/dvwa-penetration-testing-siem-analysis)
+
 ## 📄 Certifications and Training
 
 - Google Cybersecurity Professional Certificate
