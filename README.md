@@ -157,6 +157,13 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Applied filtering concepts for dates, false positives, threat-family attribution, and healthcare-sector relevance.
 - [View Project](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-03-threat-intelligence-workflow)
 
+### Day 4 – SIEM Log Extraction and IOC Analysis
+- Investigated two simulated security incidents using firewall and EDR log information.
+- Extracted and filtered external IP addresses and domains while excluding internal and known-good infrastructure.
+- Reconstructed SIEM queries using filtering, conditional logic, and aggregation.
+- Organized potentially malicious indicators into structured IOC reports.
+- [View Project](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-04-siem-log-extraction-ioc-analysis)
+
 ## 📄 Certifications and Training
 
 - Google Cybersecurity Professional Certificate
