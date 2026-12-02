@@ -172,6 +172,12 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Organized potentially malicious indicators into structured IOC reports.
 - [View Project](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-04-siem-log-extraction-ioc-analysis)
 
+#### Day 5 – Domain Intelligence and Dark Web Investigation
+- Investigated domain registration records, DNS history, and infrastructure relationships across two simulated cyber threat campaigns.
+- Examined dark web forum intelligence and assessed potential connections between infrastructure sellers and campaign activity.
+- Developed adversary profiles and documented intelligence findings with appropriate attribution limitations.
+- [View Project](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-05-domain-intelligence-dark-web-investigation)
+
 ## 📄 Certifications and Training
 
 - Google Cybersecurity Professional Certificate
