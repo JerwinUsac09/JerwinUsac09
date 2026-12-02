@@ -198,6 +198,6 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 
 ## 🤳 Connect with Me
 
-- [LinkedIn](PASTE-YOUR-LINKEDIN-URL-HERE)
+- [LinkedIn]((https://www.linkedin.com/in/usacdin-jerwin-c-41129a216/))
 - [GitHub](https://github.com/JerwinUsac09)
 
