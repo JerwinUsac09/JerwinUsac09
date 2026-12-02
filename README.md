@@ -164,6 +164,12 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Organized potentially malicious indicators into structured IOC reports.
 - [View Project](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-04-siem-log-extraction-ioc-analysis)
 
+#### Day 4 – Hands-on: Internal Data Capture and SIEM Integration
+- Conducted network reconnaissance using Nmap and identified exposed FTP and SSH services.
+- Investigated FTP directories and retrieved access log information.
+- Examined system access activity and reviewed related security events through Kibana.
+- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/day-04-internal-data-capture-siem-integration)
+
 ## 📄 Certifications and Training
 
 - Google Cybersecurity Professional Certificate
