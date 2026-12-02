@@ -188,7 +188,13 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 
 - Google Cybersecurity Professional Certificate
 - Cisco Networking Academy – Junior Cybersecurity Analyst (In Progress)
-- AMA Cybersecurity Program – TESDA (Certificate Pending)
+  
+### Cyber Threat Intelligence Analysis – Level III
+- **Institution:** AMA University
+- **In partnership with:** TESDA
+- **Training Duration:** 92 Hours
+- Completed training covering CTI collection, analysis, OSINT, SIEM integration, domain intelligence, threat hunting, and intelligence reporting.
+- [View Certificate and Training Details](https://github.com/JerwinUsac09/github-portfolio/tree/main/certifications/ama-cyber-threat-intelligence-level-iii)
 
 ## 🤳 Connect with Me
 
