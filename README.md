@@ -36,6 +36,24 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Used `jq` to filter and extract information from structured security logs.
 - [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/suricata-custom-rule-detection)
 
+### Hands-on: Metasploitable2 Exploitation and SIEM Monitoring
+- Performed network reconnaissance and explored vulnerable services using Nmap and Metasploit.
+- Practiced exploitation techniques against Metasploitable2 in a controlled virtual lab.
+- Reviewed Metasploit sessions and examined security monitoring through a SIEM dashboard.
+- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/metasploitable2-exploitation-and-siem)
+
+### Hands-on: DVWA Penetration Testing and SIEM Analysis
+- Enumerated web application directories using Gobuster and reviewed vulnerability findings with OWASP ZAP.
+- Investigated security events through Elastic/Kibana and examined activity associated with testing.
+- Practiced command injection and investigated reverse-shell activity in a controlled DVWA environment.
+- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/dvwa-penetration-testing-siem-analysis)
+
+### Hands-on: Internal Data Capture and SIEM Integration
+- Conducted network reconnaissance using Nmap and identified exposed FTP and SSH services.
+- Investigated FTP directories and retrieved access log information.
+- Examined system access activity and reviewed related security events through Kibana.
+- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/day-04-internal-data-capture-siem-integration)
+
 ## 🛠️ Technical Activities
 
 ### Network Security Hardening Assessment
@@ -125,6 +143,8 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Demonstrated basic security automation and IP-based access management.
 - [View Activity](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/python/ip-allow-list-management)
 
+## Cybersecurity Activities
+
 ### AMA Cybersecurity Program
 
 #### Day 1 – Ethical Audit of a Cyber Threat Intelligence Request
@@ -139,18 +159,6 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Examined attack progression, persistence, credential access, lateral movement, and data exfiltration.
 - [View Activity](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-02-ransomware-threat-intelligence-analysis)
 
-#### Day 2 – Hands-on: Metasploitable2 Exploitation and SIEM Monitoring
-- Performed network reconnaissance and explored vulnerable services using Nmap and Metasploit.
-- Practiced exploitation techniques against Metasploitable2 in a controlled virtual lab.
-- Reviewed Metasploit sessions and examined security monitoring through a SIEM dashboard.
-- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/metasploitable2-exploitation-and-siem)
-
-#### Day 3 – Hands-on: DVWA Penetration Testing and SIEM Analysis
-- Enumerated web application directories using Gobuster and reviewed vulnerability findings with OWASP ZAP.
-- Investigated security events through Elastic/Kibana and examined activity associated with testing.
-- Practiced command injection and investigated reverse-shell activity in a controlled DVWA environment.
-- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/dvwa-penetration-testing-siem-analysis)
-
 #### Day 3 – Cyber Threat Intelligence Scoping and Automated IoC Harvesting
 - Evaluated a simulated intelligence request and defined ethical, privacy, and OSINT collection boundaries.
 - Developed and reviewed a Python-based threat intelligence harvesting workflow using five source categories.
@@ -163,12 +171,6 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Reconstructed SIEM queries using filtering, conditional logic, and aggregation.
 - Organized potentially malicious indicators into structured IOC reports.
 - [View Project](https://github.com/JerwinUsac09/github-portfolio/tree/main/activities/ama-cybersecurity-program/day-04-siem-log-extraction-ioc-analysis)
-
-#### Day 4 – Hands-on: Internal Data Capture and SIEM Integration
-- Conducted network reconnaissance using Nmap and identified exposed FTP and SSH services.
-- Investigated FTP directories and retrieved access log information.
-- Examined system access activity and reviewed related security events through Kibana.
-- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/day-04-internal-data-capture-siem-integration)
 
 ## 📄 Certifications and Training
 
