@@ -54,6 +54,12 @@ Junior Cybersecurity Analyst | Google Cybersecurity Professional Certificate Gra
 - Examined system access activity and reviewed related security events through Kibana.
 - [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/day-04-internal-data-capture-siem-integration)
 
+### Hands-on: Nmap Reconnaissance and Linux Privilege Investigation
+- Conducted network reconnaissance and service detection using Nmap.
+- Examined Base64-encoded information and investigated SSH access.
+- Practiced Linux user and privilege verification, including identifying a root-level session.
+- [View Lab](https://github.com/JerwinUsac09/github-portfolio/tree/main/labs/day-05-nmap-linux-privilege-investigation)
+
 ## 🛠️ Technical Activities
 
 ### Network Security Hardening Assessment
